@@ -6,7 +6,7 @@
 
 [![播放：无尽前海，一镜逛完十三个模块](media/current/all-modules-tour.jpg)](https://baiziyu2002git.github.io/ZiyuQuant/media/current/all-modules-tour.mp4)
 
-**置顶总览** · 同一个窗口，一镜到底，中文字幕。[打开影像页](https://baiziyu2002git.github.io/ZiyuQuant/#tour) ｜ [本地视频](media/current/all-modules-tour.mp4)
+**置顶总览** · 先看无尽前海的真实启动动画，再用 88 秒逛完十三个模块，附中文字幕。[打开影像页](https://baiziyu2002git.github.io/ZiyuQuant/#tour) ｜ [本地视频](media/current/all-modules-tour.mp4)
 
 ## 公开研究工具
 
