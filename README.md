@@ -8,6 +8,12 @@
 
 **置顶总览** · 同一个窗口，一镜到底，中文字幕。[打开影像页](https://baiziyu2002git.github.io/ZiyuQuant/#tour) ｜ [本地视频](media/current/all-modules-tour.mp4)
 
+## 公开研究工具
+
+**[市场情绪与趋势 · by白子瑜](https://tech-daily-report.pages.dev/白子瑜行业恐贪值看板v1.3)**：对照大盘和申万一级行业的情绪分、指数走势与大盘策略表现。服务器更新计划为北京时间每日 00:30，数据实际覆盖到哪一天，以页头日期为准。
+
+**[高精度回测框架](backtest-framework/)**：用于中低频因子的 IC、Rank IC 和分层回测。框架逐笔核算现金、持仓和交易费用，并考虑交易限制，便于从净值追溯到成交。
+
 ## 最近更新
 
 **[因子图谱](https://baiziyu2002git.github.io/ZiyuQuant/#atlas)**：先看看库里哪些因子相似，再用八轴雷达看它们放在一起补了什么、还缺什么。
